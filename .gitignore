@@ -1,0 +1,28 @@
+# Ignore VS Code server and extension binaries
+.vscode-server/
+
+# Ignore OS and editor files
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Ignore build artifacts
+build/
+dist/
+*.o
+*.so
+*.a
+*.out
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore node_modules (if any)
+node_modules/
+
+# Ignore logs
+*.log
+
+# Add more patterns as needed for your project

@@ -1,0 +1,11 @@
+builtin-programs/web/setup.folk
+
+{display monitor} {when {Wish $::thisNode uses display "monitor" with width 1920 height 1080 refreshRate 59940} with environment {}}
+{camera /dev/v4l/by-path/pci-0000:00:14.0-usb-0:5:1.0-video-index0} {when {Wish $::thisNode uses camera "/dev/v4l/by-path/pci-0000:00:14.0-usb-0:5:1.0-video-index0" with width 1280 height 720 framerate 60.0} with environment {}}
+{exposure /dev/v4l/by-path/pci-0000:00:14.0-usb-0:5:1.0-video-index0} {when {
+          Wish camera /dev/v4l/by-path/pci-0000:00:14.0-usb-0:5:1.0-video-index0 uses exposure time 1700 us
+        } with environment {}}
+{camera /dev/v4l/by-path/pci-0000:00:14.0-usb-0:7.1:1.0-video-index0} {when {Wish $::thisNode uses camera "/dev/v4l/by-path/pci-0000:00:14.0-usb-0:7.1:1.0-video-index0" with width 1920 height 1080 framerate 30.0} with environment {}}
+{exposure /dev/v4l/by-path/pci-0000:00:14.0-usb-0:7.1:1.0-video-index0} {when {
+          Wish camera /dev/v4l/by-path/pci-0000:00:14.0-usb-0:7.1:1.0-video-index0 uses exposure time 0 us
+        } with environment {}}
